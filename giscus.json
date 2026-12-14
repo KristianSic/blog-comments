@@ -1,0 +1,4 @@
+{
+  "origins": ["https://ksic.dev"],
+  "originsRegex": ["http://localhost:[0-9]+"]
+}
